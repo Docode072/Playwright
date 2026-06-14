@@ -15,7 +15,7 @@ export class LoginPage{
     }
 
     async assertLoginSuccess(){
-        await expect(this.page).toHaveURL('/inventory.html/i');
+        await expect(this.page).toHaveURL('/inventory.html');
     }
 
     async assertLoginFailure(){
